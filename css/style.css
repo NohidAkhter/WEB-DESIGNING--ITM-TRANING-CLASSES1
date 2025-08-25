@@ -1,5 +1,5 @@
-nav{
-    background: rgba(255, 255, 255,);
+nav {
+    background: rgba(255, 255, 255, );
     /* width: 100%; */
     height: 65px;
     display: flex;
@@ -10,9 +10,11 @@ nav{
     position: fixed;
     top: 0;
     z-index: 1;
-}   
-.menu a{
-    text-decoration: none; /* use for remove underline */
+}
+
+.menu a {
+    text-decoration: none;
+    /* use for remove underline */
     text-transform: uppercase;
     padding: 0 10px;
     font-weight: bold;
@@ -20,17 +22,19 @@ nav{
 
 }
 
-body{
+body {
     max-width: 100vw;
 }
-.banner{
+
+.banner {
     background: url(/image/food\ panda\ image.webp);
     width: 100%;
     height: 650px;
     background-repeat: no-repeat;
     background-size: cover;
-} 
-.banner h1{
+}
+
+.banner h1 {
     text-align: center;
     font-size: 60px;
     background: yellowgreen;
@@ -39,34 +43,40 @@ body{
     position: relative;
     top: 40%;
 }
-.news{
+
+.news {
     background: linear-gradient(to right, green, blue, red);
     width: 100%;
     height: 50px;
 }
-.news marquee{
+
+.news marquee {
     color: white;
     font-size: 30px;
     line-height: 50px;
 }
-.about{
+
+.about {
     padding: 150px;
     text-align: 30px;
     background: blanchedalmond;
 }
-.about h2{
+
+.about h2 {
     text-transform: capitalize;
     font-size: 30px;
     margin-bottom: 10px;
     text-shadow: 3px 3px 3px red;
 }
-.about p{
+
+.about p {
     line-height: 25px;
     letter-spacing: 1px;
     word-spacing: 1px;
     margin-bottom: 10px;
 }
-.about button{
+
+.about button {
     width: 215px;
     height: 42px;
     background: rgb(226, 28, 180);
@@ -74,29 +84,33 @@ body{
     border: none;
     border-radius: 10px;
 }
+
 /* team css */
-.team{
+.team {
     padding: 150px 200px;
     text-align: center;
-    background: linear-gradient(rgba(0, 0, 0, 0.7)),url(/image/food\ panda\ image.webp);
+    background: linear-gradient(rgba(0, 0, 0, 0.7)), url(/image/food\ panda\ image.webp);
     color: white;
     /* background: url(/image/food\ panda\ image.webp); */
     /* background-repeat: no-repeat; */
     /* background-size: cover; */
 }
-.team h2{
+
+.team h2 {
     text-transform: capitalize;
     font-size: 30px;
     margin-bottom: 10px;
     text-shadow: 3px 3px 3px red;
 }
-.team p{
+
+.team p {
     line-height: 25px;
     letter-spacing: 1px;
     word-spacing: 1px;
     margin-bottom: 10px;
 }
-.team button{
+
+.team button {
     width: 215px;
     height: 42px;
     background: rgb(212, 11, 172);
@@ -104,29 +118,171 @@ body{
     border: none;
     border-radius: 10px;
 }
-.contact{
+
+.contact {
     padding: 150px 200px;
     text-align: center;
     background-color: blanchedalmond;
-    background: linear-gradient(to left, yellowgreen,black);
+    background: linear-gradient(to left, yellowgreen, black);
 }
-.contact h2{
+
+.contact h2 {
     text-transform: capitalize;
     font-size: 30px;
     margin-bottom: 10px;
     text-shadow: 3px 3px 3px red;
 }
-.contact p{
+
+.contact p {
     line-height: 25px;
     letter-spacing: 1px;
     word-spacing: 1px;
     margin-bottom: 10px;
 }
-.contact button{
+
+.contact button {
     width: 215px;
     height: 42px;
     background: rgb(226, 28, 180);
     color: white;
     border: none;
     border-radius: 10px;
+}
+
+/* footer  */
+/* footer style  */
+footer {
+    background: white;
+    padding: 20px 0;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.footer-logo img {
+    width: 120px;
+}
+
+.footer-links,
+.footer-contact {
+    margin: 10px;
+}
+
+.footer-links h3 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.footer-links a {
+    display: block;
+    color: #555;
+    text-decoration: none;
+    margin: 5px 0;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #e91e63;
+}
+
+.footer-contact p {
+    margin: 5px 0;
+    color: #555;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 15px;
+    color: #555;
+    font-size: 14px;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+/* Responsive Design */
+
+/* for table (max width 992px) */
+@media (max-width: 992px) {
+    nav {
+        padding: 0 40px;
+    }
+
+
+    .banner h1 {
+        font-size: 40px;
+        width: 70%;
+    }
+
+    .about,
+    .team,
+    .contact {
+        padding: 80px 50px;
+    }
+}
+
+/* For mopbile device (max width 768px) */
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+
+
+        .menu {
+            margin-top: 10px;
+        }
+    }
+
+
+    .banner h1 {
+        font-size: 28px;
+        width: 90%;
+    }
+
+    .about,
+    .team,
+    .contact {
+        padding: 50px 20px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        display: inline-block;
+        margin: 5px 10px;
+    }
+}
+
+/* For very small screen (max width 480px) */
+@media (max-width: 480px) {
+    .banner h1 {
+        font-size: 22px;
+        padding: 10px;
+    }
+
+    .about h2,
+    .team h2,
+    .contact h2 {
+        font-size: 22px;
+    }
+
+    .about button,
+    .team button,
+    .contact button {
+        width: 150px;
+        height: 38px;
+        font-size: 14px;
+    }
 }
